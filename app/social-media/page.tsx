@@ -15,7 +15,7 @@ export default function SocialMediaPage() {
             name: "LinkedIn",
             handle: "Mochamad Yoga Nofan N",
             desc: "Professional network, work experiences, and academic achievements.",
-            link: "https://linkedin.com",
+            link: "https://linkedin.com/in/mochamadyoganofan",
             color: "hover:bg-[#0077B5] hover:text-white hover:border-[#0077B5]",
             icon: (
                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
@@ -41,7 +41,7 @@ export default function SocialMediaPage() {
             name: "Instagram",
             handle: "@yoganofan",
             desc: "Behind the scenes, organization updates, and personal visual diary.",
-            link: "https://instagram.com",
+            link: "https://instagram.com/yoganvn",
             color: "hover:bg-gradient-to-tr hover:from-[#fd5949] hover:to-[#d6249f] hover:text-white hover:border-transparent",
             icon: (
                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
@@ -52,7 +52,7 @@ export default function SocialMediaPage() {
         {
             id: 4,
             name: "Email",
-            handle: "hi.yoganofan@gmail.com",
+            handle: "yoganovann@gmail.com",
             desc: "For inquiries, collaborations, or just a friendly chat.",
             link: "mailto:hi.yoganofan@gmail.com",
             color: "hover:bg-black hover:text-white hover:border-black",
